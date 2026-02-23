@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Save Image to Downloads",
+  "version": "1.0.0",
+  "description": "Adds a context menu to quickly save images to Downloads folder.",
+  "permissions": ["downloads", "contextMenus"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
